@@ -1,11 +1,12 @@
 {
     "compilerOptions": {
-        "target": "es2026",
+        "ignoreDeprecations": "6.0",
+        "target": "es2020",
         "strict": true,
-        "outfile": "app.js",
-        "module": "es6"
+        "module": "es6",
+        "rootDir": ".",
     },
     "include": [
-        "app.js"
+        "app.ts"
     ]
 }
